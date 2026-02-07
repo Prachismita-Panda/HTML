@@ -1,0 +1,42 @@
+.myform{
+    box-sizing: border-box;
+    width:580px;
+    
+    margin:50px 500px 500px 500px; 
+   background-color:pink;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   flex-direction: column;
+  
+
+}
+
+#first{
+    color: rgb(3, 18, 20);
+    padding-bottom: 20px;
+    padding-top:20;
+}
+
+#second{
+    color:rgb(58, 8, 29);
+    padding-bottom: 20px;
+}
+#third{
+    color:rgb(8, 50, 41);
+    padding-bottom: 20px;
+}
+
+#fourth{
+    color:rgb(38, 49, 4);
+    padding-bottom: 20px;
+}
+
+#normal{
+    color: rgb(149, 104, 49);
+}
+
+#normal:hover{
+    color:black;
+    background-color: chartreuse;
+}

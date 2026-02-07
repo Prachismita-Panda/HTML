@@ -1,0 +1,43 @@
+#main{
+    height:200px;
+    width:200px;
+    box-sizing: border-box;
+    border:1px solid black;
+    margin:auto;
+}
+
+#nomain{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:20px;
+    margin:30px;
+}
+#grey{
+    background-color: grey;
+    height:30px;
+    width:30px;
+    
+
+
+}
+
+#blue{
+    background-color: blue;
+    height:30px;
+    width:30px;
+   
+}
+
+#yellow{
+    background-color: yellow;
+    height:30px;
+    width:30px;
+   
+}
+
+#green{
+    background-color: green;
+    height:30px;
+    width:30px;
+}

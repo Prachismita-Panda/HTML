@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="main">
+    </div> <br/>
+    <div id="nomain">
+        <div id="grey" onclick="changeGrey()"></div>
+        <div id="blue" onclick="changeBlue()"></div>
+        <div id="yellow" onclick="changeYellow()"></div>
+        <div id="green" onclick="changeGreen()"></div>
+
+    </div>
+    
+</body>
+<script>
+    function changeGrey(){
+        document.getElementById("main").style.backgroundColor = "grey";
+    }
+    function changeBlue(){
+        document.getElementById("main").style.backgroundColor = "blue";
+    }
+    function changeYellow(){
+        document.getElementById("main").style.backgroundColor = "yellow";
+    }
+    function changeGreen(){
+        document.getElementById("main").style.backgroundColor = "green ";
+    }
+</script>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="main" onclick="main()"></div>
+</body>
+<script>
+    function main(){
+        var temp=0;
+        if(temp==0){
+            temp = 1;
+            changeSmily();
+        }
+        else{
+            temp = 0;
+            changeAngry();
+        }
+    }
+    function changeSmily(){
+        document.getElementbyId("main").style.backgroundImage=url("./Smiling Emoji [Download IOS Smiling Emojis].png");
+    }
+    function changeAngry(){
+        document.getElementbyId("main").style.image=url("./emoji-anger-emoticon-iphone-angry-emoji-115630146799aeoop7kx6.png");
+    }
+</script>
+</html>

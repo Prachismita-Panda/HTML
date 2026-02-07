@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <h1 id="display">0</h1>
+        <div>
+            <button id="one" onclick="one()">1</button>
+            <button id="two" onclick="two()">2</button>
+            <button onclick="plus()">+</button>
+        </div>
+    </div>
+
+    <script>
+        let display = 0;
+
+        function one(){
+            num=document.getElementById("one").innerHTML;
+            console.log(num);
+            display=display+num;
+            console.log(display)
+            document.getElementById("display").innerHTML=display;
+        }
+
+        function two(){
+            num=document.getElementById("two").innerHTML;
+            console.log(num);
+            display=display+num;
+            console.log(display)
+            document.getElementById("display").innerHTML=display;
+        }
+
+       
+        function plus(){
+
+            add=document.getElementById("display").innetHTML;
+                
+        }
+    </script>
+    
+</body>
+</html>

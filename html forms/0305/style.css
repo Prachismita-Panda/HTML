@@ -1,0 +1,42 @@
+#myform{
+    box-sizing: border-box;
+    width:480px;
+    text-align: center;
+    padding:10px;
+    border: 0px solid gold;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.477);
+    background-color: gold;
+    color:black;
+    line-height: 20px;
+}
+
+#myform h2{
+    font-size: 30px;
+    text-align: start;
+}
+
+.center{
+    align:center;
+    border:0; 
+    text-align: center;
+   
+}
+
+div{
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.pa{
+    padding-right: 25px;;
+}
+
+#button{
+    align:center;
+    margin:10px;
+    padding:5px 5px 5px ;
+    text-align: center;
+    text-align: center;
+    background-color:rgb(210, 210, 210);
+    outline: none;
+}

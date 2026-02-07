@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1 id="one">Expense Tracker</h1>
+    <div id="container">
+        <div id="first">
+            <div>
+                <label for="budget">Enter Monthly Budget</label>
+                 <input type="text" id="budget" />
+            </div><br/>
+            <button onclick="submit()">Submit</button>
+            <button onclick="clear()">Clear</button>
+        </div>
+        <div id="second">
+            <div>
+                <label for="item">Enter item name</label>
+                <input type="text" id="item"/>
+            </div>
+            <div>
+                <label for="price">Enter Price</label>
+                <input type="text" id="price"/>
+            </div>
+            <button onclick="submit1()">Submit</button>
+            <button onclick="clear1()">Clear</button>
+        </div>
+    </div>
+    <div id="third">
+        <div id="bud"><h3>Budget</h3>
+            <p id="budget"></p>
+        </div> 
+        <div>
+            <h3>Expenses</h3>
+            <p ></p>
+        </div>
+        <div>
+            <h3>Balance</h3>
+            <p></p>
+        </div>
+        
+        
+    </div>
+    <div id="fourth">
+        <div id="exp">
+            <h3>Expenses</h3>
+            <p id="expense"></p>
+        </div>
+        <div id="spent">
+            <h3>Spent</h3>
+            <p id="price"></p>
+        </div>
+        
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

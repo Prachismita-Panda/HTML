@@ -1,0 +1,26 @@
+h1{
+    text-align: center;
+    text-decoration: underline;
+}
+
+*{
+   
+}
+
+#formm{
+    box-sizing: border-box;
+    width: 490px;
+    background-color: #e1dada;
+    text-align: center;
+    justify-content: space-between;
+    padding-top:5px;
+}
+
+.myform{
+    padding:10px;
+    margin:10px;
+}
+
+#first-name{
+   
+}
