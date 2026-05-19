@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.text img{
+    width:100%;
+}
+
+#cards{
+    
+    border: 1px solid transparent;
+    height:400px;
+    width:300px;
+    align-items: center;
+    display: flex;
+    align-items: center;
+    
+}
+
+.text .text-box {
+    text-align:center;
+    margin:30px;
+    background: white;
+   
+}
+
+.text .text-box .inline-text{
+    display: flex;
+    justify-content:space-around;
+
+}
