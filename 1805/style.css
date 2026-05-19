@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding:0;
+}
+#navbar{
+    display:flex;
+    /* background-color: yellow; */
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 80px;
+}
+#nav-links{
+    display: flex;
+}
+#nav-links li{
+    list-style: none;
+    /* background-color: yellow; */
+    padding: 10px;
+}
+#nav-links li a{
+    text-decoration: none;
+}
+#navbar img{
+    width: 180px;
+}

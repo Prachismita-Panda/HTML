@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+}
+
+.box{
+    border: 1px solid red;
+    width: 400px;
+}
+
+#header{
+    display: flex;
+    justify-content: space-between;
+}
+
