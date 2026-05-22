@@ -1,33 +1,39 @@
 *{
     margin:0;
     padding:0;
-    box-sizing: border-box;
-}
-
-.text img{
-    width:100%;
-}
-
-#cards{
     
-    border: 1px solid transparent;
+}
+#cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+    padding: 0 80px;
+    
+}
+.box{
+    border: 1px solid black;
+    box-sizing: border-box;
+    padding:20px;
     height:400px;
     width:300px;
-    align-items: center;
-    display: flex;
-    align-items: center;
-    
+    text-align:center; 
+    margin-top: 30px; 
+}
+img{
+    width:250px;
+    height: 250px;
+    border: 1px solid navy;
+    border-radius: 10%;
 }
 
-.text .text-box {
-    text-align:center;
-    margin:30px;
-    background: white;
-   
+.box h4{
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
 }
 
-.text .text-box .inline-text{
-    display: flex;
-    justify-content:space-around;
-
+.box p{
+    font-size: 15px;
 }
+
